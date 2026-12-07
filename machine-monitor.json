@@ -1,0 +1,800 @@
+{
+    "name": "Machine Monitor",
+    "device": "TPP2W(G2)",
+    "description": "",
+    "shortDescription": "",
+    "version": "0.1.19",
+    "runtime": "zephyr",
+    "featureFlags": [],
+    "featureFlagMap": {},
+    "skus": [],
+    "features": [
+        {
+            "id": "boardsetting",
+            "settings": {
+                "ID": "mquecbkte5plbdjo9sl",
+                "POE": "0",
+                "5VDIRECT": "0",
+                "WIFIANTENNA": "0",
+                "GPRSANTENNA": "0",
+                "TPB": "true",
+                "VPK": "1",
+                "DIN": "1",
+                "POWERADAPTER": "apr-p0008",
+                "ASM": "asm+rp",
+                "NOTES": "",
+                "TIBBIT_STASH": ""
+            }
+        },
+        {
+            "id": "general",
+            "settings": {
+                "ID": "mquecbkttwt2hgq703",
+                "GENERAL": "",
+                "ADVANCED": "",
+                "DEVICE_NAME": "Device_Name_1",
+                "FIRMWAREVERSION": "1.0.0",
+                "TIMEZONE": "0",
+                "DST": "0",
+                "LATITUDE": "0",
+                "LONGITUDE": "0",
+                "LOGGING": "sys.debugprint",
+                "LOG_CONTROL": "0",
+                "LOG_DEBUG_MODULES": "all",
+                "PRJ_CONF": ""
+            }
+        },
+        {
+            "id": "global_vars",
+            "settings": {
+                "ID": "mquecbktwgvfvpgurtd",
+                "INTERVAL": "1",
+                "DEBUG_PRINT": "0",
+                "VARS": [],
+                "AUTOVARS": [
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczeehiwy550xe7utg",
+                            "VARNAME": "T04_6_S1_L1",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczeedkhcu5xrg0qhl",
+                            "FEATURE_SETTING": "L1NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczeehif7zlwjjgygo",
+                            "VARNAME": "T04_6_S1_L2",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczeedkhcu5xrg0qhl",
+                            "FEATURE_SETTING": "L2NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczeehii69prljbes",
+                            "VARNAME": "T04_6_S1_L3",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczeedkhcu5xrg0qhl",
+                            "FEATURE_SETTING": "L3NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczekz4z7vszzseghh",
+                            "VARNAME": "T04_6_S3_L1",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczekxjpwhpr13v89r",
+                            "FEATURE_SETTING": "L1NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczekz4gcja6qz790d",
+                            "VARNAME": "T04_6_S3_L2",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczekxjpwhpr13v89r",
+                            "FEATURE_SETTING": "L2NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczekz4ze6nsozxldq",
+                            "VARNAME": "T04_6_S3_L3",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczekxjpwhpr13v89r",
+                            "FEATURE_SETTING": "L3NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczfb7gwsfuwbo42t",
+                            "VARNAME": "T63_2_S5",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczfb5w30nt6pz3pjb",
+                            "FEATURE_SETTING": "NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczfhcllntivjf2ns",
+                            "VARNAME": "T03_1_S7_L1",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczfh2ngodfs69ztl",
+                            "FEATURE_SETTING": "L1NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    },
+                    {
+                        "id": "variable",
+                        "settings": {
+                            "ID": "mxczfhclgjceiabzpy9",
+                            "VARNAME": "T03_1_S7_L2",
+                            "DATATYPE": "boolean",
+                            "NAME": "",
+                            "FEATURE": "mxczfh2ngodfs69ztl",
+                            "FEATURE_SETTING": "L2NAME",
+                            "MINIMUM": 0,
+                            "MAXIMUM": 1,
+                            "DEFAULT": "1",
+                            "POLL_INTERVAL": ""
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "net",
+            "settings": {
+                "ID": "mquecbkt7eahgszzc6g",
+                "ENABLED": "1",
+                "DHCP": "1",
+                "IP": "1.0.0.1",
+                "NM": "255.255.255.0",
+                "GI": "1.0.0.1"
+            }
+        },
+        {
+            "id": "flash_devices",
+            "settings": {
+                "ID": "mqueccssuznhrlmb4ap",
+                "FLASH_DEVICES": [
+                    {
+                        "id": "flash_device",
+                        "settings": {
+                            "ID": "mxcze315mdqmq0uw1q9",
+                            "NAME": "flash0",
+                            "BUILTIN": "1",
+                            "BUILTINID": "flash0",
+                            "LINKED_FEATURE": "",
+                            "FLASH_DEVICE_NAME": "flash0",
+                            "LABEL": "",
+                            "PATH": "",
+                            "PARTITIONS": [
+                                {
+                                    "id": "flash_partition",
+                                    "settings": {
+                                        "ID": "mxcze315rowmkmqrn7m",
+                                        "NAME": "boot_partition",
+                                        "ADDRESS": "8200",
+                                        "SIZE": "457728",
+                                        "LABEL": "boot_partition",
+                                        "MOUNT_POINT": ""
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "id": "flash_device",
+                        "settings": {
+                            "ID": "mxcze315wa027lvd4qh",
+                            "NAME": "at45db081e",
+                            "BUILTIN": "1",
+                            "BUILTINID": "at45db081e",
+                            "LINKED_FEATURE": "",
+                            "FLASH_DEVICE_NAME": "at45db081e",
+                            "LABEL": "",
+                            "PATH": "",
+                            "PARTITIONS": [
+                                {
+                                    "id": "flash_partition",
+                                    "settings": {
+                                        "ID": "mxcze315a5d3wi18b9k",
+                                        "NAME": "storage_partition",
+                                        "ADDRESS": "0",
+                                        "SIZE": "1048576",
+                                        "LABEL": "storage_partition",
+                                        "MOUNT_POINT": "/lfs"
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "id": "peripheral_wiring",
+            "settings": {
+                "ID": "mquecdkhubfazo3zmsk",
+                "ENABLED": "1",
+                "LAYOUT_DATA": "[]",
+                "CUSTOM_SHAPES": "[]",
+                "CUSTOM_GROUPS": "[]"
+            }
+        },
+        {
+            "id": "datetime",
+            "settings": {
+                "ID": "mquece9nfn3kvdkizho"
+            }
+        },
+        {
+            "id": "dhcp",
+            "settings": {
+                "ID": "mquece9n9swb69v12g"
+            }
+        },
+        {
+            "id": "time",
+            "settings": {
+                "ID": "mquecebjj4h4tkoi25d"
+            }
+        },
+        {
+            "id": "sock",
+            "settings": {
+                "ID": "mquecebjkw6smsjwht"
+            }
+        },
+        {
+            "id": "timers",
+            "settings": {
+                "ID": "mxcze33n0d41fh7kgaqp",
+                "DEBUG_PRINT": "0",
+                "TIMERS": []
+            }
+        },
+        {
+            "id": "cron",
+            "settings": {
+                "ID": "mxcze33na75m51nqpep",
+                "SCHEDULES": []
+            }
+        },
+        {
+            "id": "commands",
+            "settings": {
+                "ID": "mxcze33n2x61wnnabuc",
+                "COMMANDS": []
+            }
+        },
+        {
+            "id": "log",
+            "settings": {
+                "ID": "mxcze33ny22z6xulfla",
+                "ENABLED": "0"
+            }
+        },
+        {
+            "id": "gpio_matrix",
+            "settings": {
+                "ID": "mxcze33nw0kso4i8vj",
+                "MATRICES": []
+            }
+        },
+        {
+            "id": "stg",
+            "settings": {
+                "ID": "mxcze33nw2smcc9bdb",
+                "ENABLED": "0",
+                "STG_DEBUG_PRINT": "0",
+                "STORAGE": "EEPROM",
+                "STG_TIMESTAMP": "0",
+                "REDUNDANCY": "0",
+                "STG_MAX_NUM_SETTINGS": "0",
+                "STG_RAM_ARRAY_SIZE": "0",
+                "STG_MAX_SETTING_NAME_LEN": "0",
+                "STG_MAX_SETTING_VALUE_LEN": "0",
+                "SETTINGS": []
+            }
+        },
+        {
+            "id": "tbl",
+            "settings": {
+                "ID": "mxcze33nazo67z7wqbb",
+                "ENABLED": "0",
+                "TBL_DEBUG_PRINT": "0",
+                "WEBENABLED": "1",
+                "TABLES": [],
+                "STORAGE_PATH": "/lfs"
+            }
+        },
+        {
+            "id": "firmware_upgrade",
+            "settings": {
+                "ID": "mxcze33n24mnlmqlyys",
+                "ENABLED": "0"
+            }
+        },
+        {
+            "id": "cell",
+            "settings": {
+                "ID": "mxcze33ngt8wol4qt1",
+                "ENABLED": "0",
+                "CELL_MODE": "CELL__PPP_MODE_ISENABLED",
+                "CELL_APN": "",
+                "CELL_UN": "myusername@realm",
+                "CELL_PW": "",
+                "CELL_PIN": "?",
+                "CELL_BAND_TYPE": "1",
+                "CELL__DEBUG_PRINT": "1",
+                "CELL_LOG_LEVEL": "2"
+            }
+        },
+        {
+            "id": "bt",
+            "settings": {
+                "ID": "mxcze33nchck2hduyj",
+                "ENABLED": "0",
+                "DEVICENAME": "MyBTDevice",
+                "EMULATION": "PL_WLN_BT_EMULATION_MODE_MICROCHIP",
+                "TXBUF": "1",
+                "RXBUF": "1"
+            }
+        },
+        {
+            "id": "mqtt",
+            "settings": {
+                "ID": "mxcze33nqzq2ewgizs8",
+                "GENERAL": "",
+                "CERTIFICATE": "",
+                "ENABLED": "0",
+                "MQTT_APP_CLIENT_ID": "Client_ID_1",
+                "MQTT_NAME": "MQTT_Name_1",
+                "MQTT_PASSWORD": "Password",
+                "MQTT_SERVER_HOST": "1.0.0.1",
+                "MQTT_DESTINATION_PORT": "1883",
+                "MQTT_TLS": "0",
+                "MQTT_KEEPALIVE_INTERVAL": "60",
+                "MQTT_DEBUG_PRINT": "1",
+                "CERTIFICATEFILE": "",
+                "CLIENT_CERTIFICATE_PATH": "",
+                "TOPICS": []
+            }
+        },
+        {
+            "id": "cgg",
+            "settings": {
+                "ID": "mxcze33o2srpf4yvvmy",
+                "GENERAL": "",
+                "SETTINGS": "",
+                "CONSOLE": "",
+                "ADVANCED": "",
+                "ENABLED": "0",
+                "SERVER": "192.168.1.201",
+                "SERVER_PORT": "1883",
+                "USERNAME": "",
+                "PASSWORD": "",
+                "DEBUG_PRINT": "0",
+                "WIDGETS": [],
+                "WIDGET_GROUPS": [
+                    {
+                        "id": "widget_group",
+                        "settings": {
+                            "ID": "mxcze33ozgkrt216xth",
+                            "GROUPID": "group1",
+                            "NAME": "Group",
+                            "WIDGETS": []
+                        }
+                    }
+                ],
+                "INTERVAL": "1",
+                "MQTT_KEEPALIVE_INTERVAL": "60",
+                "TLS": "0",
+                "GROUPS": [
+                    {
+                        "id": "luis_group",
+                        "settings": {
+                            "ID": "mxcze33o9csd30oteth",
+                            "GROUPID": "group1",
+                            "NAME": "General",
+                            "SETTINGS": []
+                        }
+                    }
+                ],
+                "CONSOLE_PREVIEW": "cloud",
+                "TABLES": []
+            }
+        },
+        {
+            "id": "httpserver",
+            "settings": {
+                "ID": "mxcze33o9nci4o0kp3w",
+                "GENERAL": "",
+                "ADVANCED": "",
+                "ENABLED": "0",
+                "PORT": "80",
+                "SOCKETS": "3",
+                "TXBUF": "10",
+                "RXBUF": "10",
+                "VARBUF": "1",
+                "ENDPOINTS": [],
+                "WEBSOCKETS": [],
+                "DEBUG_PRINT": "0",
+                "TLS_ENABLED": "0",
+                "CERTIFICATEFILE": ""
+            }
+        },
+        {
+            "id": "websocket_client",
+            "settings": {
+                "ID": "mxcze33oyqn9ops5az",
+                "ENABLED": "0",
+                "CONNECTIONS": []
+            }
+        },
+        {
+            "id": "http",
+            "settings": {
+                "ID": "mxcze33okrbkpjcm4q",
+                "ENABLED": "0",
+                "MAX_REQUESTS": "5",
+                "DEBUG_PRINT": "0"
+            }
+        },
+        {
+            "id": "socket",
+            "settings": {
+                "ID": "mxcze33oe5a3vk68mk",
+                "SOCKETS": []
+            }
+        },
+        {
+            "id": "dns",
+            "settings": {
+                "ID": "mxcze33o6hpg55qmre4",
+                "ENABLED": "0",
+                "SERVER1": "8.8.8.8",
+                "SERVER2": "",
+                "DNS_TIMEOUT": "5000",
+                "DNS_DEBUG_PRINT": "0"
+            }
+        },
+        {
+            "id": "sntp",
+            "settings": {
+                "ID": "mxcze33oxbed8z7a9jp",
+                "ENABLED": "1",
+                "DEBUGPRINT": "0",
+                "SNTP_SERVER": "216.239.35.0"
+            }
+        },
+        {
+            "id": "mbedtls",
+            "settings": {
+                "ID": "mxcze33o4qjk13f91i9",
+                "ENABLED": "0",
+                "DEBUG": "0",
+                "CONFIGS": "\nCONFIG_MBEDTLS_HEAP_SIZE=16384\nCONFIG_MBEDTLS_SSL_MAX_CONTENT_LEN=1024\nCONFIG_MBEDTLS_SSL_OUT_CONTENT_LEN=1024\n\n#CONFIG_MBEDTLS_HEAP_SIZE=30000\n#CONFIG_MBEDTLS_SSL_MAX_CONTENT_LEN=4096\n#CONFIG_MBEDTLS_SSL_IN_CONTENT_LEN=4096\n#CONFIG_MBEDTLS_SSL_OUT_CONTENT_LEN=1024\n\n#CONFIG_MBEDTLS_KEY_EXCHANGE_ECDHE_ECDSA_ENABLED=y\n#CONFIG_MBEDTLS_KEY_EXCHANGE_ECDHE_RSA_ENABLED=y\n#CONFIG_MBEDTLS_ECP_C=y\n#CONFIG_MBEDTLS_ECDH_C=y\n#CONFIG_MBEDTLS_ECDSA_C=y\n#CONFIG_MBEDTLS_ECP_DP_SECP256R1_ENABLED=y\n#CONFIG_MBEDTLS_ECP_DP_SECP384R1_ENABLED=y\n#CONFIG_MBEDTLS_CIPHER_GCM_ENABLED=y\n#CONFIG_MBEDTLS_SHA384=y\n\n#CONFIG_MBEDTLS_BUILTIN=y\n#CONFIG_NRF_SECURITY=n\n#CONFIG_NORDIC_SECURITY_BACKEND=n\n\n# Debug output: the Debug Messages setting.\n\n\n                "
+            }
+        },
+        {
+            "id": "snmp_agent",
+            "settings": {
+                "ID": "mxcze33of4qlmw0baw9",
+                "GENERAL": "",
+                "SYSTEM": "",
+                "V3": "",
+                "ADVANCED": "",
+                "ENABLED": "0",
+                "PORT": "161",
+                "READ_COMMUNITY": "public",
+                "WRITE_COMMUNITY": "private",
+                "OBJECTS": [],
+                "SYSDESCR": "Tibbo Device",
+                "SYSOBJECTID": "1.3.6.1.4.1.20738",
+                "SYSCONTACT": "",
+                "SYSNAME": "",
+                "SYSLOCATION": "",
+                "V3_ENABLED": "0",
+                "USERS": [],
+                "OBJECT_CAPACITY": "16",
+                "LOG_LEVEL": "4"
+            }
+        },
+        {
+            "id": "smtp_client",
+            "settings": {
+                "ID": "mxcze33oibbdj2hviii",
+                "GENERAL": "",
+                "AUTH": "",
+                "TEMPLATE": "",
+                "ADVANCED": "",
+                "ENABLED": "0",
+                "SERVER": "",
+                "PORT": "465",
+                "SECURITY": "tls",
+                "FROM_ADDRESS": "",
+                "AUTH_METHOD": "login",
+                "USERNAME": "",
+                "PASSWORD": "",
+                "HTML_TEMPLATE": "",
+                "TIMEOUT": "10000",
+                "LOG_LEVEL": "3"
+            }
+        },
+        {
+            "id": "modbus_master",
+            "settings": {
+                "ID": "mxcze33o7st9izimszt",
+                "DEBUG_PRINT": "0",
+                "TIMEOUT": "500",
+                "POLL_INTERVAL": "1000",
+                "FRAME_DELAY": "2",
+                "MAX_REQUESTS": "20",
+                "MODBUSDEVICES": []
+            }
+        },
+        {
+            "id": "modbus_slave",
+            "settings": {
+                "ID": "mxcze33o9cqjcsjzlt",
+                "DEBUG_PRINT": "0",
+                "SLAVEPROTOCOL": "modbus_RTU",
+                "DEVICEID": "1",
+                "SLAVE_SERIAL_PORT": "0",
+                "SLAVE_TCP_PORT": "502",
+                "MODBUSTABLEITEMS": []
+            }
+        },
+        {
+            "id": "lcd",
+            "settings": {
+                "ID": "mxcze33oq6nmz9tzs2",
+                "GENERAL": "",
+                "IMAGES_GROUP": "",
+                "SETTINGS": "",
+                "TABLES_GROUP": "",
+                "ENABLED": "0",
+                "BACKCOLOR": "#000000",
+                "FORECOLOR": "#ffffff",
+                "LOGFONT": "LCD_SMALL_FONT",
+                "DISPLAY_REFRESH_MS": "30",
+                "WIDGETS": [],
+                "SCREENS": [],
+                "IMAGES": [],
+                "LCD_SCREEN_WIDGET_COLUMNS": 320,
+                "LCD_SCREEN_WIDGET_ROWS": 240,
+                "GROUPS": [
+                    {
+                        "id": "luis_group",
+                        "settings": {
+                            "ID": "mxcze33o6jn8np0gves",
+                            "GROUPID": "group2",
+                            "NAME": "General",
+                            "SETTINGS": []
+                        }
+                    }
+                ],
+                "TABLES": []
+            }
+        },
+        {
+            "id": "web_dashboard",
+            "settings": {
+                "ID": "mxcze33ogx2eiqbi1de",
+                "GENERAL": "",
+                "SETTINGS": "",
+                "ADVANCED": "",
+                "CUSTOM_PAGES": "",
+                "ENABLED": "0",
+                "TABLESENABLED": "1",
+                "SETTINGSENABLED": "1",
+                "WIDGETENABLED": "1",
+                "INTERVAL": "1",
+                "DASHBOARD_TITLE": "Device Console",
+                "GROUPS": [
+                    {
+                        "id": "luis_group",
+                        "settings": {
+                            "ID": "mxcze33o683smcivnzk",
+                            "GROUPID": "group3",
+                            "NAME": "General",
+                            "SETTINGS": []
+                        }
+                    }
+                ],
+                "WIDGETS": [],
+                "WIDGET_GROUPS": [
+                    {
+                        "id": "widget_group",
+                        "settings": {
+                            "ID": "mxcze33ou2tvuy90tha",
+                            "GROUPID": "group2",
+                            "NAME": "Group",
+                            "WIDGETS": []
+                        }
+                    }
+                ],
+                "USER": "admin",
+                "PASSWORD": "",
+                "USER_REGULAR": "user",
+                "USER_PASSWORD": "",
+                "WEB_ADMIN_WIDGET_COLUMNS": "10",
+                "WEB_ADMIN_WIDGET_ROWS": "15",
+                "CONSOLE_PREVIEW": "device",
+                "TABLES": [],
+                "CUSTOM_PAGES_REFRESH_INTERVAL": "2",
+                "CUSTOM_PAGES_JSON": "[]",
+                "CUSTOM_PAGES_EDITOR": ""
+            }
+        },
+        {
+            "id": "luis",
+            "settings": {
+                "ID": "mxcze33ohhcf94jtl69",
+                "ENABLED": "0",
+                "BTENABLED": "1",
+                "WEBENABLED": "0",
+                "START_ENABLED": "1",
+                "PASSWORD": "",
+                "GROUPS": []
+            }
+        },
+        {
+            "id": "ds_man",
+            "settings": {
+                "ID": "mxcze33ob0prz0s52y7",
+                "ENABLED": "0",
+                "GROUPS": []
+            }
+        },
+        {
+            "id": "custom_features",
+            "settings": {
+                "ID": "mxcze33o6i2zq6vqio",
+                "FEATURES": []
+            }
+        },
+        {
+            "id": "tibbit_04_6",
+            "settings": {
+                "ID": "mxczeedkhcu5xrg0qhl",
+                "SOCKET": "1",
+                "TIBBIT": "04_6",
+                "PLATFORM": "",
+                "NAME": "T04_6_S1",
+                "L1NAME": "T04_6_S1_L1",
+                "L1MODE": "0",
+                "L2NAME": "T04_6_S1_L2",
+                "L2MODE": "0",
+                "L3NAME": "T04_6_S1_L3",
+                "L3MODE": "0"
+            }
+        },
+        {
+            "id": "tibbit_04_6",
+            "settings": {
+                "ID": "mxczekxjpwhpr13v89r",
+                "SOCKET": "3",
+                "TIBBIT": "04_6",
+                "PLATFORM": "",
+                "NAME": "T04_6_S3",
+                "L1NAME": "T04_6_S3_L1",
+                "L1MODE": "0",
+                "L2NAME": "T04_6_S3_L2",
+                "L2MODE": "0",
+                "L3NAME": "T04_6_S3_L3",
+                "L3MODE": "0"
+            }
+        },
+        {
+            "id": "tibbit_20",
+            "settings": {
+                "ID": "mxczf05hn4c5oek1nxp",
+                "SOCKET": "2",
+                "TIBBIT": "20",
+                "PLATFORM": ""
+            }
+        },
+        {
+            "id": "tibbit_63_2",
+            "settings": {
+                "ID": "mxczfb5w30nt6pz3pjb",
+                "SOCKET": "5",
+                "TIBBIT": "63_2",
+                "PLATFORM": "",
+                "NAME": "T63_2_S5",
+                "INTERRUPT": "0"
+            }
+        },
+        {
+            "id": "tibbit_03_1",
+            "settings": {
+                "ID": "mxczfh2ngodfs69ztl",
+                "SOCKET": "7",
+                "TIBBIT": "03_1",
+                "PLATFORM": "",
+                "NAME": "T03_1_S7",
+                "L1NAME": "T03_1_S7_L1",
+                "L2NAME": "T03_1_S7_L2"
+            }
+        },
+        {
+            "id": "tibbit_21",
+            "settings": {
+                "ID": "mxczfjsgo78ma1fvn9m",
+                "SOCKET": "8",
+                "TIBBIT": "21",
+                "PLATFORM": ""
+            }
+        },
+        {
+            "id": "tibbit_25",
+            "settings": {
+                "ID": "mxczfm6g9ws9vev5axq",
+                "SOCKET": "9",
+                "TIBBIT": "25",
+                "PLATFORM": ""
+            }
+        },
+        {
+            "id": "tibbit_18",
+            "settings": {
+                "ID": "mxczfnwnn6isp43df4c",
+                "SOCKET": "10",
+                "TIBBIT": "18",
+                "PLATFORM": ""
+            }
+        }
+    ]
+}
